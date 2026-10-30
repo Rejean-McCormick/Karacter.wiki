@@ -1,48 +1,44 @@
 # Characters and Collections
 
-## What a character includes
+A Karacter profile combines identity, preferences, emotions, inner world, narrative conflicts, relationships, and visual identity. The name and current universe do not determine personality.
 
-The **Studio** profile is the source of truth for a character's identity and visual interpretation. Fields include:
+## Character anatomy
 
-| Area | Examples |
+| Area | What it records |
 |---|---|
-| Identity | Name, role / archetype, collection |
-| Personal details | Interests, habits, visual signature |
-| Inner world | Motivation or values, fears, reactions |
-| Emotional palette | Recurring emotions that can coexist or change |
-| Personality polarities | Paired tendencies, visual cues, contextual trade-offs |
-| Images | A distinct portrait for each visual theme |
+| **Identity** | Name, role, universe membership, keywords |
+| **Polarities** | Contextual paired preference axes (0–6 + 0–6 = 6) |
+| **Emotional palette** | Emotions the character may experience; not a permanent mood |
+| **Inner world** | Values, motivation, fear and habitual reaction |
+| **Narrative** | Desire, need, limiting belief, contradiction, turning point, possible growth |
+| **Relationships** | Other character IDs, relationship type, context, history and tension |
+| **Story** | Canonical events explicitly approved by the author |
+| **Visual signature** | Description, recognizable anchors, exclusions and artwork slots |
 
-The app keeps these elements separate so that **a character's emotions can change without redefining their personality**.
+## Create, edit, duplicate or delete
 
-## Create and edit
+1. In the sidebar, select a character or click **New character**.
+2. Use **Create** for identity and visual signatures. Change the **universe** field there if you need to move the character.
+3. Use **Understand** for polarities, emotions, motivations, fears, narrative depth, relationships and milestones.
+4. Use **Duplicate** to make a new editable profile. The copy is a new character, not an additional portrait slot for the same person.
+5. Use **Delete** only when intended. Karacter asks for confirmation and reports the number of associated relationships and images. Deletion is intended to remove related portraits and character relationships as one transaction.
 
-- Select **New character** to create a blank profile.
-- Select a character in the sidebar to open it.
-- Use **Save** to write the current state to the browser.
-- Use **Duplicate** to copy the character data (portraits are not copied).
-- Use **Delete** to remove a character and associated theme portraits. Make a backup before deleting.
-- Use **TXT sheet** to export one profile for editing and later import.
+Save changes are asynchronous and debounced. Watch for **Saved locally**. If you see **NOT SAVED**, use **Retry save** and protect your work with a backup.
 
-## Collections
+## Start from an archetype
 
-A collection is a **free-text grouping label**, not a different personality type. For example, King Klown belongs to `kOA`.
+In **Create**, open the template picker for **12 optional starting points**. A template seeds fictional preferences and ideas; it is not a test, diagnosis, or immutable class. See [Archetypes and Situations](Archetypes-and-Situations).
 
-Use the **Displayed collection** selector in the sidebar to show all characters, one collection, or entries without a collection. The same filter affects which characters appear in the gallery and which prompts are exported in a batch.
+## What a universe does
+
+A universe (stored internally as a collection reference) determines where a character appears in the library. A character can only have one primary universe value at a time, but the sidebar can show **multiple universes simultaneously**. These filters do not change the personality or artwork.
 
 ## Example: King Klown
 
-King Klown is a built-in fictional character and a sample of a layered personality:
+King Klown is a fictional trickster/strategist whose source-aware profile may include creative interpretations. His teal-and-cosmic visual design is an identity anchor; the separate mythic/canon forms are not automatically interchangeable individuals. Consult [King Klown Universe](King-Klown-Universe) for distinctions and provenance.
 
-- **Role:** benevolent trickster.
-- **Theme:** playful wisdom, a mysterious presence, and strategic care for the collective.
-- **Visual identity:** teal `#1e6864`, gold and black, long patterned coat, hypnotic eyes, and cosmic motifs.
-- **Motivation:** guide people through the unknown without treating chaos or order as inherently good or bad.
+## Character data vs. story data
 
-An importable character sheet is included in the application project at `fiches/king-klown.txt`. This wiki does not embed the character's portrait.
+An individual character TXT export includes the profile, not necessarily the **shared** narrative timeline or image bytes. Use a **complete ZIP/JSON backup** for your whole working universe. See [Character Sheets and Backups](Character-Sheets-and-Backups).
 
-## One personality, multiple appearances
-
-A character may be an alien, a hockey player, or a mythological creature while keeping the same profile. Switching themes does not rewrite the character's personality axes or biographical fields.
-
-**Next:** [Personality Polarities](Personality-Polarities) · [Portrait Gallery](Portrait-Gallery)
+**Next:** [Inner World and Relationships](Inner-World-and-Relationships) · [Universe Navigation](Universe-Navigation)

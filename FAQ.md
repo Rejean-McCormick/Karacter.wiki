@@ -1,47 +1,63 @@
 # Frequently Asked Questions
 
-### Does a 6 mean “good” and a 0 mean “bad”?
+### Where are the characters? I only see King Klown and Mira.
 
-**No.** The two ends of an axis are of equal value. A 6 simply means one tendency is emphasized relative to its paired tendency. See [Personality Polarities](Personality-Polarities).
+Select **All universes** in the sidebar. A **fresh Karacter 7.4 installation** includes 39 King Klown profiles plus John Doe in Blank Universe. If you are opening an old version, update to 7.4. In 7.4, the built-in packs are installed automatically; you should **not** have to import them manually. See [Universe Navigation](Universe-Navigation).
 
-### Can two poles both be high at the same time?
+### Why are there only two built-in universes?
 
-Not on the **same Karacter axis**: their two slider values always total six. This is a deliberate creative model, not a scientific claim that traits are mutually exclusive in real life.
+That is the current product decision: **King Klown** and **Blank Universe**. The old kOA / MEDIA / Canon *filters* are consolidated under King Klown, while the original source information remains within the profiles. You can create additional universes yourself.
 
-### Do different themes change a character's personality?
+### Is “All universes” a third universe?
 
-No. Themes change visual interpretation and the portrait slot. The core character profile and personality values stay the same.
+No. It is a multi-universe **view filter**.
 
-### Can I use the same character in hockey and mythology portraits?
+### Why is John Doe almost empty?
 
-Yes. Switch themes and upload a different square portrait for each one.
+He is deliberately a blank starting profile with no psychological traits imposed. See [Blank Universe](Blank-Universe).
 
-### Does Karacter generate an image for me?
+### Does a score of 6 mean that a trait is good?
 
-No. It generates **image prompts**, which you use in a separate image-generation tool.
+No. Scores represent **relative habitual preference on a creative axis**. Both poles have value and possible trade-offs.
 
-### Is Karacter available in English and French?
+### Can a person be cautious and audacious?
 
-Yes. Select **FR** or **EN** to switch supported interface labels. Your own descriptions do not get translated.
+Yes. Human traits are not strictly mutually exclusive. The two linked sliders represent a **contextual storytelling preference**, not a scientific constraint on a real person.
 
-### Can I back up each character to its own TXT file?
+### Does a simulation predict behavior?
 
-Yes. You can export one character at a time or a ZIP of individual TXT sheets. For images, export a **full JSON/ZIP backup**.
+No. It produces **three narrative hypotheses**, each with an explanation. The author may edit, reject or canonize one.
 
-### Do I need to be online?
+### Will running a simulation change a character's story?
 
-No for the local character app itself. An external image generator may require internet access.
+No. Only **Make canon** creates an approved story event. Applying growth to a belief is a separate explicit action.
 
-### Where are my characters saved?
+### Does switching a visual theme change personality?
 
-Primarily in browser storage; downloaded TXT, JSON, ZIP, and PNG files go to the browser's download destination.
+No. A visual theme changes the illustration brief and image slot, not core personality or story history.
 
-### Is this a personality test for real people?
+### Does Karacter generate images?
 
-No. Karacter is designed for creative characters and discussions about context, choices, and feelings—not clinical assessment.
+It produces prompts. The images are made with an **external generator** and then imported into Karacter.
 
-### Who is King Klown?
+### Can I save a character in TXT?
 
-King Klown is a built-in sample character: a benevolent trickster with a cosmic teal, gold, and black visual identity. His editable TXT sheet is bundled with the application.
+Yes, but TXT omits image bytes and the shared canonical timeline. Use **Backup ZIP** for a complete recovery archive.
 
-**Next:** [Getting Started](Getting-Started) · [Troubleshooting](Troubleshooting)
+### Why is the backup labeled v6 when Karacter is 7.4?
+
+**v6 is the portable backup schema**, maintained for compatibility. The app and documentation are version **7.4**.
+
+### Does the FR/EN switch translate my own writing?
+
+No. It changes supported UI strings and some built-in responses, not authored descriptions and names.
+
+### Can I share a library between computers?
+
+You can export a full JSON/ZIP and import it elsewhere. **Automatic synchronization** is not included.
+
+### Why do source-aware King Klown characters contain imaginative details?
+
+Some psychological preferences and design cues were added as **creative proposals**. The character's source panel distinguishes source-supported details from interpretations. See [King Klown Universe](King-Klown-Universe).
+
+**Next:** [Troubleshooting](Troubleshooting) · [Getting Started](Getting-Started)

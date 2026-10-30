@@ -1,33 +1,30 @@
-# English / French Interface
+# Bilingual Interface — English / Français
 
-Karacter 4.5 includes a **FR / EN** language toggle in the top bar.
+Karacter 7.4 provides an interface switch between **English (EN)** and **French (FR)**. Use the button in the top bar.
 
 ## What changes
 
-- Interface headings, navigation, labels, tips, and built-in help are translated where supported.
-- The selected language is remembered in local browser storage when permitted.
-- The character's numeric values remain the same when switching languages.
-- The application can be used locally without a translation service or network request.
+- Primary navigation: Create, Understand, Simulate, Story and Gallery.
+- Supported interface labels, help text and action controls.
+- Generated simulation explanations where localization is implemented.
+- Save-state indicators such as **Saved locally / Enregistré localement**.
 
-## What stays the same
+## What does not change
 
-- **User-written character content** is not automatically translated.
-- **Saved records and character IDs** are not rewritten when changing language.
-- **TXT and JSON field formats** are kept stable for compatibility.
-- **Generated image prompts** are mainly written in English and preserve your own entered descriptions.
+- **User-authored text**: names, biographies, custom scenarios and narrative notes remain in the language you wrote them.
+- Character IDs, linked polarity scores, stored artwork and canonical events.
+- Data-format keys and backup structure.
 
-## Troubleshooting language switching
+The locale preference is stored with the workspace, subject to local persistence. The current application makes no translation-service call.
 
-If the FR / EN controls are missing, check that the following files came from the same Karacter 4.5 distribution and are in their expected locations:
+## Example
 
-```text
-index.html
-js/data.js
-js/app.js
-js/i18n.js
-css/main.css
-```
+A character named **King Klown** retains the same profile under EN and FR. Switching the UI is not the same thing as translating all of its narrative prose.
 
-Reload the page after checking the directory structure. If a particular phrase remains in French, that may be user-entered content or a built-in text not covered by the interface translation layer.
+## If parts remain untranslated
 
-**Next:** [Installation](Installation) · [Troubleshooting](Troubleshooting)
+Some source-pack descriptions, custom templates, older authored text or technical error messages may still appear in their original language. This does not mean the character was changed. You may edit personal text manually if you want bilingual copies.
+
+For localization architecture and future contributions, see [Technical Reference](Technical-Reference) and [Contributing and Development](Contributing-and-Development).
+
+**Next:** [Getting Started](Getting-Started) · [Troubleshooting](Troubleshooting)

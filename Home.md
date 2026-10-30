@@ -1,52 +1,51 @@
-# Karacter Wiki
+# Karacter — Character Psychology Studio
 
-**Karacter 4.5 — Personality Polarity Atlas**
+**Documentation for Karacter 7.4 · English · Local-first**
 
-*One personality. Infinite worlds.*
+**Create · Understand · Simulate · Remember · Evolve · Visualize**
 
-Karacter is an offline-friendly, bilingual (English/French) character-design application. You can build fictional characters, explore contextual personality tendencies, develop emotional reactions, create square-image prompts, and maintain portraits across visual themes.
+Karacter is a bilingual (English/French) creative studio for designing fictional characters. Instead of labeling traits as *good* or *bad*, it explores **paired personality preferences**, internal conflicts, relationships, and context-dependent choices. Its offline simulation engine offers possible responses; the author decides which events become part of the character's story.
 
-> **Core idea:** A personality is not a list of virtues and flaws. Both ends of a personality axis may help or complicate a situation. Neither end is inherently better.
+> **Not a psychological diagnostic tool.** The scales are fictional design aids, not measures of human ability or worth. Reactions are explainable storytelling suggestions, not predictions about real people.
 
 ## Start here
 
-| Guide | What you'll learn |
+| Your goal | Go to |
 |---|---|
-| **[Getting Started](Getting-Started)** | Create your first character and image in a few steps |
-| [Installation](Installation) | Launch locally, without a build step |
-| [Characters and Collections](Characters-and-Collections) | Edit profiles, organize collections, meet King Klown |
-| [Personality Polarities](Personality-Polarities) | Understand two linked 0–6 sliders and customize an axis |
-| [Visual Themes and Prompts](Visual-Themes-and-Prompts) | Keep one personality across aliens, mythology, hockey, and more |
-| [Portrait Gallery](Portrait-Gallery) | Drop, crop, organize, and download square images |
+| Launch Karacter locally | [Installation](Installation) |
+| Learn the five main screens | [Getting Started](Getting-Started) |
+| Find King Klown or start fresh | [Universe Navigation](Universe-Navigation) |
+| Build a character | [Characters and Collections](Characters-and-Collections) |
+| Understand the linked 0–6 scales | [Personality Polarities](Personality-Polarities) |
+| Explore reactions and comparisons | [Simulations and Comparison](Simulations-and-Comparison) |
+| Decide what really happens in a story | [Story Memory and Growth](Story-Memory-and-Growth) |
+| Create or import artwork | [Visual Themes and Prompts](Visual-Themes-and-Prompts) and [Portrait Gallery](Portrait-Gallery) |
+| Protect your work | [Character Sheets and Backups](Character-Sheets-and-Backups) |
 
-## Explore further
+## What ships in 7.4?
 
-- [Archetypes and Situations](Archetypes-and-Situations) — 12 fictional archetypes and 8 everyday scenarios.
-- [Character Sheets and Backups](Character-Sheets-and-Backups) — individual TXT files, JSON/ZIP archives, and imports.
-- [Bilingual Interface](Bilingual-Interface) — how the FR / EN toggle works.
-- [Troubleshooting](Troubleshooting) — missing images, older scales, and browser storage.
-- [Technical Reference](Technical-Reference) — source files, storage, and formats.
-- [FAQ](FAQ) — concise answers to frequent questions.
+Two built-in universes, in this order:
 
-## At a glance
+1. **King Klown** — 39 source-aware character profiles from the Kristal MEDIA and King Clown Canon packs on a clean installation.
+2. **Blank Universe** — John Doe, a deliberately minimal character with no prescribed psychological profile.
 
-| Feature | Current behavior |
-|---|---|
-| Personality axes | Two linked sliders from 0 to 6; the two values always total 6 |
-| Neutral midpoint | 3 / 3; equal emphasis, not a rating of a person's worth |
-| Image prompt | Square 1024 × 1024; reflects personality scores and visual cues |
-| Visual themes | Original, Aliens, Women, Mythology, Hockey, or Custom |
-| Portraits | One image per character **per theme** |
-| Records | Editable, reimportable TXT sheets; complete JSON/ZIP backups |
-| Language | FR / EN toggle for interface text; user-written content is unchanged |
-| Image generation | Done outside Karacter (e.g., in ChatGPT) |
+**All universes** is a filter, not a third universe. Existing users can also have custom universes and previously saved characters; their counts may differ from a clean installation. The earlier sample Mira is preserved on an existing installation but not added to new ones.
 
-## Important boundaries
+You do **not** need to import the built-in characters. There is one **Import file** action for standardized TXT/JSON/ZIP data.
 
-Karacter is a **creative writing and discussion tool**, not a psychological assessment or clinical diagnostic application. Its paired axes are useful for storytelling but do not imply that real psychological traits are always opposites or that one pole eliminates the other.
+## Core workflow
 
-Character data and imported portraits normally remain in the **local browser's storage**, unless you export them. Export regular backups, especially before relocating the app or changing browsers.
+1. Select an existing character or start one from scratch.
+2. Define identity, habitual personality preferences, values, fears, contradictions, and relationships.
+3. Simulate a situation and review **three possible responses** with supporting reasons.
+4. Optionally choose a response as **canon** and describe its outcome.
+5. Generate an image prompt, then import the externally generated artwork.
+6. Save a complete ZIP backup with image bytes.
 
----
+## Documentation map
 
-**Suggested next page:** [Getting Started](Getting-Started)
+**Using Karacter:** [Getting Started](Getting-Started) · [Universes](Universe-Navigation) · [Characters](Characters-and-Collections) · [Polarities](Personality-Polarities) · [Inner World](Inner-World-and-Relationships) · [Simulations](Simulations-and-Comparison) · [Story](Story-Memory-and-Growth) · [Artwork](Portrait-Gallery)
+
+**Reference & help:** [King Klown Universe](King-Klown-Universe) · [Blank Universe](Blank-Universe) · [Data Safety](Data-Safety-and-Privacy) · [FAQ](FAQ) · [Troubleshooting](Troubleshooting) · [Technical Reference](Technical-Reference) · [Glossary](Glossary)
+
+> **Version note:** This wiki describes the **7.4 codebase**. The underlying portable backup format is still labeled **schema v6**; this is intentional compatibility, not an outdated application version.

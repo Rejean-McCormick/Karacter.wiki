@@ -1,64 +1,72 @@
-# Technical Reference
+# Technical Reference — Karacter 7.4
 
-## Project layout
+This page summarizes the **current implementation**, not an earlier 4.5 file layout. For versioned contracts and detailed design rationale, use the main repository's `docs/` directory.
 
-Karacter 4.5 uses plain browser-side HTML, CSS, and JavaScript:
+## Architecture
+
+Karacter is a **client-side, no-build application** built with plain JavaScript and CSS. `index.html` loads the modules in `src/`. No cloud backend, login, or mandatory external image service is required.
 
 ```text
-Karacter_project_4_5/
-├── index.html             Main interface and script entry point
-├── css/
-│   └── main.css           Responsive styles and layout
-├── js/
-│   ├── data.js            Themes, axes, sample characters, archetypes, scenarios
-│   ├── app.js             UI behavior, prompts, images, import/export
-│   └── i18n.js            FR / EN interface language layer
-├── assets/
-│   └── logo.svg           Karacter logo
-├── fiches/
-│   └── king-klown.txt     Importable sample character
-├── portraits/             Optional manual image organization
-├── sauvegardes/           Optional manual backup organization
-└── docs/                  English project documentation
+Karacter7/
+├── index.html
+├── assets/logo.svg
+├── src/
+│   ├── app.js                 # UI, screens, import/export flows
+│   ├── core.js                # Character/workspace model and migration
+│   ├── engine.js              # Explainable simulations and prompt logic
+│   ├── narrative.js           # Canon events, memory, growth
+│   ├── universes.js           # King Klown / Blank Universe alignment
+│   ├── seed.js                # Initial examples
+│   ├── kristal-pack.js        # Media-derived built-in profiles
+│   ├── kristal-integration.js
+│   ├── canon-pack.js          # Canon-derived built-in profiles
+│   ├── canon-integration.js
+│   ├── presets.js             # Twelve starting archetypes
+│   ├── batch.js               # Image filename matching
+│   ├── storage.js             # IndexedDB and JSON/ZIP backups
+│   ├── txt.js                 # Character TXT import/export
+│   ├── i18n.js                # FR/EN UI strings
+│   └── styles.css
+├── data/                       # Bundled JSON source packs
+├── fiches/                     # Individual source-derived TXT sheets
+├── docs/                       # Product and schema reference
+├── tests/                      # Regression & optional UI tests
+└── package.json
 ```
 
-This GitHub Wiki is a **separate documentation repository**. Its `.md` files do not belong inside the app's `js/`, `css/`, or `assets/` directories.
+## Key data structures
 
-## Script order
+A *workspace* contains characters, universes (collections), relationships, scenarios, simulation runs, comparisons, story events, visual themes, image metadata, and preferences. The stable **character ID** is the link target; display names can change.
 
-The entry page loads `js/data.js`, `js/app.js`, then `js/i18n.js` with `defer`. Preserve those paths and their loading order when reorganizing the project.
+A polarity stores a left score in **0–6**, and the right score is derived as **`6 - leftScore`**. Meaning is contextual; no moral ranking follows.
 
-## Data model
+## Persistence model
 
-- A character contains an identity, contextual notes, emotions, polarity axes, and per-theme image references.
-- Each polarity has a left and right label and related visual/contextual guidance.
-- The paired score model stores one value from 0 to 6; the other score is calculated as `6 - value`.
-- Theme selection changes the visual prompt and active portrait slot, **not** the personality axis values.
+**IndexedDB** is authoritative for the active workspace and image assets. Ordinary edits are coalesced; critical operations (image and workspace changes, deletion, full restoration) use transactions. Save-state feedback reports pending/saved/error. A small legacy localStorage reader is retained for one-time migration from older releases; localStorage is not the current primary workspace store.
 
-## Storage
+## Backup formats
 
-| Browser feature | Used for |
-|---|---|
-| `localStorage` | Character state and local UI preferences |
-| `IndexedDB` | Stored portrait blobs (when available) |
-| File downloads | TXT exports, JSON data, ZIP backups, PNG portraits |
+- **Application 7.4** exports **KaracterBackup schema v6** intentionally.
+- Complete JSON includes workspace plus base64 image assets with SHA-256 integrity metadata.
+- Complete ZIP contains an application JSON backup plus supporting TXT sheets and prompts.
+- Individual TXT exports use `KARACTER CHARACTER SHEET v6` and include machine-readable JSON, but no artwork bytes or shared story timeline.
 
-The app does not have a cloud database, login system, server synchronization, or integrated image-generation API.
+Custom compressed ZIPs may be unsupported by the built-in reader. Prefer an export generated by Karacter itself or import the extracted JSON.
 
-## Customization
+## Tests
 
-| File | Where to change things |
-|---|---|
-| `css/main.css` | Colors, spacing, layouts, responsive behavior |
-| `js/data.js` | Themes, default axes, archetypes, sample characters |
-| `js/app.js` | Editing, gallery, prompts, imports, exports |
-| `js/i18n.js` | English/French interface translations |
-| `assets/logo.svg` | Brand mark asset |
+From the app root, with Node.js 20+ installed:
 
-Test import/export and older backups after modifying stored data fields. **Never use the current browser state as your only copy of important characters.**
+```sh
+npm test
+```
 
-## Publishing a wiki
+The `npm test` script runs the included Node-based model, narrative, storage, pack and universe tests without `npm install`. Optional Python browser smoke tests require a compatible Playwright/Chromium setup.
 
-GitHub Wikis are separate Git repositories (`OWNER/REPO.wiki.git`). To publish this documentation, use the companion publishing instructions supplied with the wiki archive.
+**Caveat:** isolated browser tests and IndexedDB test doubles do not certify persistence after a real browser is closed and reopened; test this on the actual target device.
 
-**Next:** [Character Sheets and Backups](Character-Sheets-and-Backups) · [Home](Home)
+## Wiki vs. repository documentation
+
+The GitHub Wiki is a **separate Git repository**, typically `OWNER/REPO.wiki.git`. This wiki provides navigable user documentation. The main source repository's **`docs/`** holds versioned architecture decisions, requirements, JSON schemas and release notes. Keep them in sync when behavior changes.
+
+**Next:** [Contributing and Development](Contributing-and-Development) · [Publishing the Wiki](Publishing-the-Wiki)

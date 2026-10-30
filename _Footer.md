@@ -1,3 +1,3 @@
-**Karacter 4.5** · English Wiki · [Home](Home) · [Getting Started](Getting-Started) · [Backups](Character-Sheets-and-Backups) · [Troubleshooting](Troubleshooting)
+**Karacter 7.4** · [Home](Home) · [Start](Getting-Started) · [Universes](Universe-Navigation) · [Backups](Character-Sheets-and-Backups) · [Help](Troubleshooting)
 
-*Creative character-building documentation. Not a psychological diagnostic tool.*
+*Local-first fiction studio · Personality preferences are not moral scores · Simulation is not diagnosis*.

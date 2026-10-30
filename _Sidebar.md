@@ -1,22 +1,34 @@
-**Karacter 4.5**
+**Karacter 7.4**
 
-**Overview**
+**Welcome**
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Installation](Installation)
 
-**Create & Explore**
-- [Characters & Collections](Characters-and-Collections)
-- [Personality Polarities](Personality-Polarities)
-- [Archetypes & Situations](Archetypes-and-Situations)
+**Universes & Characters**
+- [Universe Navigation](Universe-Navigation)
+- [King Klown](King-Klown-Universe)
+- [Blank Universe](Blank-Universe)
+- [Characters](Characters-and-Collections)
 
-**Images**
-- [Visual Themes & Prompts](Visual-Themes-and-Prompts)
+**Personality & Story**
+- [Polarities](Personality-Polarities)
+- [Inner World & Relationships](Inner-World-and-Relationships)
+- [Archetypes & Scenarios](Archetypes-and-Situations)
+- [Simulations & Comparison](Simulations-and-Comparison)
+- [Story Memory & Growth](Story-Memory-and-Growth)
+
+**Art & Data**
+- [Themes & Prompts](Visual-Themes-and-Prompts)
 - [Portrait Gallery](Portrait-Gallery)
-
-**Data & Support**
 - [Sheets & Backups](Character-Sheets-and-Backups)
-- [Bilingual Interface](Bilingual-Interface)
+- [Privacy & Data Safety](Data-Safety-and-Privacy)
+
+**Help & Development**
+- [EN / FR](Bilingual-Interface)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Technical Reference](Technical-Reference)
+- [Glossary](Glossary)
+- [Contributing](Contributing-and-Development)
+- [Publish Wiki](Publishing-the-Wiki)

@@ -1,42 +1,39 @@
 # Portrait Gallery
 
-## Importing portraits
+Karacter's Gallery stores imported image assets by **character + visual theme + image mode**. The same character can therefore have a portrait, an expression sheet, and an action illustration in several visual themes.
 
-Once you have generated and saved a portrait:
+## Import a single image
 
-1. Select the character and the intended **visual theme**.
-2. Drop the image file onto the **Character portrait** area, or select the upload control.
-3. Karacter processes the image and displays it as a square thumbnail.
-4. Switch to **Gallery** to view characters in the active theme.
+1. Select a character in **Create** or open **Gallery**.
+2. Choose the intended theme and image mode.
+3. Click the image area or **Select image**, then choose a file. Drag-and-drop also works in the Create image area.
+4. Review the **square crop preview**. Adjust zoom and horizontal/vertical position.
+5. Confirm to save the cropped PNG into the selected image slot.
 
-You can also place images onto the appropriate character card in the gallery.
+The single-image importer supports **PNG, JPEG, WEBP and AVIF** with a **30 MB input limit**. The app creates a square output; it does not rename or overwrite your original source file on your disk.
 
-## Supported files and processing
+## Batch import
 
-- Supported input types: PNG, JPEG, WEBP, GIF, and AVIF, subject to browser support.
-- Maximum uploaded file size: **30 MB** per image.
-- Karacter takes a **center-cropped square** from the source image.
-- The stored/downloadable portrait is a **1024 × 1024 PNG**.
-- Original files on your computer are **not renamed or overwritten**.
+Use **Gallery → Batch import** for up to **30 files** in one operation. Filenames must match known characters and themes unambiguously:
 
-The generated download name follows the character and visual theme, such as `karacter_king-klown_alien.png` (the exact slug depends on the current name/theme).
+```text
+karacter_<character-slug>_<theme-id-slug>_<portrait|expressions|action>.png
+```
 
-## Per-theme portraits
+The app shows the proposed mapping before import. Unknown or ambiguous filenames are skipped and reported. Existing images are not silently overwritten; the batch workflow requires approval. Batch images use **center cropping**, so choose the single-image workflow when framing matters.
 
-Each character can have **one portrait per theme**. For example:
+## Gallery filters
 
-| Character | Theme | Stored slot |
-|---|---|---|
-| King Klown | Original | Original portrait |
-| King Klown | Aliens | Alien portrait |
-| King Klown | Hockey | Hockey portrait |
+Filter by **theme** and **image mode**. The sidebar's **universe selection** also limits the gallery to characters in the displayed universes. To view all artwork, choose **All universes** and clear the gallery theme/mode filters.
 
-Changing themes switches which slot is displayed; it does **not** erase the other versions or change the character's personality.
+## Download and remove
 
-## Storage and backups
+Gallery tiles provide image downloads and removal controls. Removing an image deletes that stored slot, not the entire character. Deleting a character can remove its associated artwork, so export a full backup first.
 
-Portrait files are stored in the browser when image storage is available. **TXT character sheets do not contain image bytes.** To preserve all portraits, export a complete **JSON** or **Backup ZIP**.
+## Storage is not a folder
 
-The `portraits/` folder in the project is only a convenient folder for images you manually store there. The browser cannot silently save files into it.
+The `assets/` folder in the source project contains static app assets. Imported artwork is stored in browser **IndexedDB** for the selected local origin. It does not automatically appear as a PNG in your extracted project folder.
 
-**Next:** [Character Sheets and Backups](Character-Sheets-and-Backups) · [Visual Themes and Prompts](Visual-Themes-and-Prompts)
+An **individual TXT sheet has no image bytes**. Use a full **JSON/ZIP backup** to preserve the gallery. See [Character Sheets and Backups](Character-Sheets-and-Backups).
+
+**Next:** [Visual Themes and Prompts](Visual-Themes-and-Prompts) · [Data Safety and Privacy](Data-Safety-and-Privacy)

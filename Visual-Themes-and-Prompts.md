@@ -1,50 +1,42 @@
 # Visual Themes and Image Prompts
 
-## Visual themes
+**A visual theme changes representation, not personality.** A King Klown character can be illustrated in an alien, mythological or hockey-inspired setting without losing its underlying identity, relationships, or story memory.
 
-Karacter can reinterpret the same character in several worlds while retaining their personality:
+## Themes, styles and image modes
 
-| Theme | Visual direction |
-|---|---|
-| Original | The character's own world, with no imposed species or profession |
-| Aliens | Reimagined as an extraterrestrial character |
-| Women | Reimagined as a woman while preserving personality |
-| Mythology | Reimagined as a mythological or fantasy creature |
-| Hockey | Reimagined as a hockey player |
-| Custom | A shared world description you provide |
+- **Universe**: library membership (King Klown or Blank Universe).
+- **Visual theme**: reimagines a character's setting/species/visual treatment; Karacter ships preset themes and supports custom themes.
+- **Style**: the requested artistic treatment (for example storybook, game, comic, fantasy or photographic).
+- **Image mode**: the kind of image requested.
 
-A theme applies to the **visual representation**. It does not edit the underlying personality axes or the character's motivations.
+| Image mode | Intended output | Use it for |
+|---|---|---|
+| **Portrait** | One recognizable square character portrait | Identity and gallery thumbnails |
+| **Expressions** | A sheet of four emotional expressions | Emotional range and acting reference |
+| **Action** | A character in a particular narrative situation | Showing personality through choices and context |
 
-## Illustration styles
+Each character can retain separate images for each **theme + mode** combination.
 
-Select an illustration style in the theme settings, such as **Storybook**, **3D video game**, **Comic book**, **Animation**, **Painted fantasy**, or **Photographic**.
+## Generate an external image
 
-## Prompt workflow
+1. In **Create**, choose the character, visual theme, image mode and style.
+2. Write an expressive **visual signature** plus stable identity anchors (such as distinctive hair, jacket, colors or symbols).
+3. Add **exclusions** for unwanted visual elements.
+4. Adjust the character's polarities under **Understand** if needed.
+5. Use **Regenerate** to produce a fresh prompt, then **Copy** or export it.
+6. Paste the prompt into ChatGPT/DALL·E or another image generator.
+7. Save the result as an image file and import it into Karacter.
 
-1. Open a character in **Studio**.
-2. Select the current theme and an illustration style.
-3. Fill the **Visual signature** field with recognizable details.
-4. Adjust the **Personality polarities**; the prompt uses their paired scores and visual cues.
-5. Review the **ChatGPT / DALL·E prompt** field.
-6. Select **Copy prompt** to copy it, then generate a square portrait in an external image generator.
-7. Save the output image and import it into Karacter.
+Karacter itself **does not generate image pixels** or call an external image API. It cannot promise that independent generators will draw the same face perfectly across themes.
 
-The prompt is primarily in English, even if the application is set to French. User-entered words are preserved as written.
+## What the prompt uses
 
-## Prompt behavior
+The prompt engine combines identity and visual anchors with theme, style, selected personality cues, and (for an action scene) narrative context. It does not treat visual appearance as proof of a personality trait. A character's visual signature is a *design brief*, not a psychological diagnosis.
 
-Karacter requests a **square 1024 × 1024** portrait. It combines the current theme, selected style, visual signature, character motivation, and personality cues to encourage recognizable interpretations across different worlds.
+If you edit the prompt directly, your draft is preserved until you regenerate it. To apply newly changed axes to an edited prompt, use **Regenerate**.
 
-If you edit the prompt manually, Karacter preserves your text until you select **Regenerate**. The latest slider settings are used when it regenerates.
+## Batch prompts
 
-## Export prompts for a collection
-
-In **Gallery** or **Archetypes**, use the batch-prompt export to save a TXT file containing prompts for the currently displayed collection and active theme. This is useful for creating several portraits in one visual universe.
-
-## Limitations
-
-- Karacter **does not generate images itself** or call DALL·E directly.
-- Generating images requires an external image tool and may require an internet connection or an external account.
-- Karacter does **not** create a deterministic identical face across different tools; visual continuity depends on your descriptions, reference images, and the generator.
+The Create screen includes a batch-prompt export for multiple character prompts. Confirm the selected visual theme and check the generated text before sending it to an image provider. **Batch prompts** are text instructions, not generated artwork.
 
 **Next:** [Portrait Gallery](Portrait-Gallery) · [Personality Polarities](Personality-Polarities)

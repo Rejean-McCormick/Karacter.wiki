@@ -1,50 +1,53 @@
-# Installation and Local Launch
+# Installation
 
 ## Requirements
 
-Karacter 4.5 is a local web app. It includes HTML, CSS, and JavaScript and has **no required package installation or compilation step**. A modern browser with JavaScript enabled is needed. Internet access is not required for character editing; generating an image in an external service is separate.
+- A reasonably current desktop browser with JavaScript and **IndexedDB** enabled.
+- The extracted Karacter 7.4 project folder, including `index.html`, `src/`, and `assets/`.
+- Python 3 **only if** you choose the recommended local-server workflow.
+- No `npm install`, account, database server, or paid image API is needed for ordinary local use.
 
-## Launch with the ZIP package
+## Recommended: local server
 
-1. Download and extract the full Karacter project archive.
-2. Keep the directory layout intact:
+Extract the application ZIP, open a terminal in the `Karacter7` folder, then run:
 
-   ```text
-   Karacter_project_4_5/
-   ├── index.html
-   ├── css/
-   │   └── main.css
-   ├── js/
-   │   ├── data.js
-   │   ├── app.js
-   │   └── i18n.js
-   ├── assets/
-   │   └── logo.svg
-   ├── fiches/
-   ├── portraits/
-   ├── sauvegardes/
-   └── docs/
-   ```
+```sh
+python -m http.server 8080
+```
 
-3. Open `index.html` from the extracted folder.
-4. Confirm that the interface appears and select the preferred **FR / EN** language.
+Visit **http://localhost:8080** in your browser. On Windows, `py -m http.server 8080` may work if `python` is not on your PATH.
 
-## Offline use and data locations
+This remains a **local** app: the Python server serves files from your computer; it does not create a cloud account. Keep the same browser profile, host, and port when reopening the app because IndexedDB is tied to the browser origin.
 
-- **Character records:** local browser storage (`localStorage`).
-- **Portraits:** browser image storage (`IndexedDB`) when available.
-- **Downloads:** saved to the browser's download destination, **not** silently to `fiches/`, `portraits/`, or `sauvegardes/`.
+## Alternative: open directly
 
-Browser policies for files opened with `file://` can vary. If you move the project, use a different browser, or open it from a different origin, the browser may not display the old local records. This is why a portable [Backup ZIP](Character-Sheets-and-Backups) is important.
+Double-click `index.html`. The interface may work under `file://`, but local storage behavior differs across browsers and paths. For a collection you intend to keep, prefer the local-server method and maintain full backups.
 
-If your browser restricts local-file storage, try a compatible browser or serve the directory from a simple local web server. A local web server usually uses a different storage origin, so export before switching.
+## Updating from an older release
 
-## Updating versions
+1. In the existing version, export a **complete Backup ZIP**.
+2. Keep that ZIP in a folder separate from the app.
+3. Extract the new version without mixing old and new `src` files.
+4. Start it using the **same local origin** if you want to retain browser data.
+5. Let the one-time universe migration complete. Missing built-in characters are merged without overwriting personal edits; existing custom universes are retained.
+6. If your old browser data does not appear, use **Import file** with a supported full backup after verifying you are willing to replace the current workspace.
 
-1. Open your older Karacter copy.
-2. Export a complete backup (preferably **Backup ZIP**).
-3. Extract the new version into its own directory.
-4. Open the new `index.html` and import the backup.
-5. Review any polarities converted from older scale models.
+The **King Klown** and **Blank Universe** profiles are already bundled. Do not import separate universe packs just to see them.
+
+## Project layout
+
+```text
+Karacter7/
+├── index.html
+├── src/          # JavaScript modules and CSS
+├── assets/       # Original logo
+├── data/         # Bundled universe/source packs
+├── docs/         # Versioned technical/product reference
+├── fiches/       # Exportable sample/source character sheets
+├── tests/        # Automated and optional UI checks
+└── package.json
+```
+
+If you want to develop or run Node tests, see [Contributing and Development](Contributing-and-Development).
 
 **Next:** [Getting Started](Getting-Started) · [Troubleshooting](Troubleshooting)

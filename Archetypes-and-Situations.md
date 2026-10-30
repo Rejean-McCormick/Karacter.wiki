@@ -1,42 +1,36 @@
 # Archetypes and Situations
 
-## Twelve archetypes
+## Optional archetype templates
 
-The **Archetypes** tab provides **12 fictional starting templates**, including the Dreamer, Protector, Observer, Trickster, Mediator, Adventurer, Perfectionist, Inventor, and other roles.
+Karacter includes **12 fictional starting templates** available through the character-creation flow. They help you begin with a coherent but editable profile. They are **not** diagnoses, immutable personality classes, or claims about real people.
 
-- **Create** starts a new character based on the selected archetype.
-- **Apply** updates an existing character's archetype-related profile and polarity data while keeping the character's name, collection, and existing portraits.
+A template creates a character whose identity and preferences can be modified afterward. If you prefer to build everything yourself, use **New character** or start with John Doe in Blank Universe.
 
-An archetype is a creative starting point, not a diagnosis or fixed identity. Every field can be edited afterward.
+Typical creative approaches include an explorer, observer, protector, dreamer, mediator, trickster, inventor, or other archetypal roles. The exact template names are available in the application's localized picker.
 
-## Eight everyday situations
+## Scenarios are editable
 
-The **Situations** tab includes **8 scenarios** for discussing reactions, such as:
+The **Simulate** screen contains built-in everyday scenarios and supports **new custom situations**. A situation includes a title, context, guiding question, tags, and default stakes. You can edit its contents. The application allows deletion of user-created scenarios; built-in ones are protected from deletion in the UI.
 
-- Being excluded from a group activity.
-- Losing a game.
-- Facing an unfamiliar experience.
-- Witnessing perceived unfairness.
-- Making a mistake in front of others.
-- Achieving a difficult goal.
-- Disagreeing with a friend.
-- Experiencing a last-minute change of plans.
+## Three levels of stakes
 
-For each scenario, the app offers possible responses to four questions:
-
-| Dimension | Question |
+| Stakes | Example narrative implication |
 |---|---|
-| Feeling | What might the character feel? |
-| Thought | What might the character think? |
-| Action | What might the character do? |
-| Need | What might help the character in that moment? |
+| **Low** | Mild inconvenience or playful disagreement |
+| **Medium** | A meaningful personal or social consequence |
+| **High** | Serious loss, loyalty, danger, or urgent decision |
 
-You can edit the responses and save them with that character. **Reset to initial ideas** clears the customized response for the selected situation.
+Stakes shape the simulation's context but do not make any personality type automatically good or bad.
 
-## Using the prompts for discussion
+## The four essential questions
 
-A situation can trigger multiple feelings at once. Compare how different characters respond, and ask whether a tendency that helps in one context creates difficulty in another. The goal is **exploration, empathy, and storytelling**, not predicting how children or adults will behave.
+When you examine a candidate reaction, ask:
 
-You can export an individual scenario as a **TXT discussion sheet**. This is a separate document, not a reimportable full character profile.
+1. **Feeling:** What emotions might coexist?
+2. **Interpretation:** What story is the character telling themselves?
+3. **Action:** What might they actually do?
+4. **Need and trade-off:** What are they trying to protect, and at what cost?
 
-**Next:** [Characters and Collections](Characters-and-Collections) · [Personality Polarities](Personality-Polarities)
+Karacter produces three options with evidence so you can compare alternatives, revise the wording, or reject them all.
+
+**Next:** [Simulations and Comparison](Simulations-and-Comparison) · [Story Memory and Growth](Story-Memory-and-Growth)

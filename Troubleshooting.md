@@ -1,45 +1,68 @@
 # Troubleshooting
 
-## I still see an old 1–7 scale
+Use this checklist before changing or reinstalling files. **Export a complete ZIP first whenever possible.**
 
-You are probably opening an older HTML file (`karacter_v4.html`, for example). Open **`index.html` from Karacter 4.5**. A current personality axis has **two linked 0–6 sliders** with a total of six.
+## Only a few characters are visible
 
-## The FR / EN controls do not appear
+- Choose **All universes** above the character list.
+- Clear the search box.
+- Confirm you opened **Karacter 7.4**, not an older 4.x or 5.x folder.
+- A clean v7.4 project should have built-in **King Klown** and **Blank Universe** filters. An existing browser profile can have additional custom records.
 
-Confirm `js/i18n.js` exists next to `js/app.js` and `js/data.js` in the extracted project. Reload the latest `index.html`.
+## I cannot find the old “Import Canon” buttons
 
-## The app is blank or missing styles
+Those buttons were deliberately removed. Built-in characters are packaged with Karacter. **Import file** is only for standardized external TXT/JSON/ZIP data.
 
-Make sure the ZIP was fully extracted and you kept the original folder structure. The page needs `css/main.css`, all three `js/` files, and `assets/logo.svg`.
+## John Doe has no personality axes
 
-## Characters disappeared after moving the folder
+Expected: **Blank Universe** is intentionally minimal. Open **Understand → Studio** and add axes as needed.
 
-Local storage behavior can depend on the browser and the `file://` path. Return to the old installation, export **Backup ZIP**, then import it into the new one. Opening the files from a new location does not necessarily expose earlier browser records.
+## I see an old 1–7 score
 
-## My portrait disappeared
+You are probably viewing an obsolete HTML file. In v7.4, each axis has **two linked 0–6 sliders** whose total is six. Do not mix JavaScript from different project versions.
 
-Check both the **selected character** and the **current theme**. Different themes have different portrait slots. Browser image storage may also have been cleared or restricted.
+## The page is blank or buttons do nothing
 
-## My TXT character sheet has no picture
+- Extract the complete release folder, not just `index.html`.
+- Confirm `src/` and `assets/` are beside `index.html`.
+- Use a modern browser with JavaScript enabled.
+- Open the browser developer console for module or syntax errors.
+- Prefer `python -m http.server 8080` from the application folder to avoid `file://` restrictions.
 
-Expected: TXT contains a readable character record, not image bytes. Use **JSON** or **Backup ZIP** to preserve the gallery images.
+## My data disappeared after moving the application
 
-## The image prompt does not change after I move a slider
+Browser storage is **origin-specific**. A different folder under `file://`, browser profile, host, or port may expose a different local database. Return to your previous origin if possible, export **Backup ZIP**, then import it at the new origin.
 
-If you manually edited the prompt text, Karacter protects those edits. Select **Regenerate** to rebuild a new prompt from the current profile and polarity settings.
+## I see NOT SAVED / NON ENREGISTRÉ
 
-## Dragging an image doesn't work
+The local save did not complete. Use **Retry save**; check available browser storage, blocked IndexedDB, and whether another tab holds an old database connection. Do not assume unsaved changes are durable. Make a safety export if possible.
 
-Download the generated image file to your device first; dragging an image preview from another page may not supply a supported file. Upload a PNG, JPEG, WEBP, GIF, or AVIF under 30 MB, and check browser support.
+## An image is missing
 
-## Importing a complete backup replaced my characters
+Verify selected **character**, **visual theme**, **image mode**, and **universe filter**. Images are saved in separate slots and the gallery may be filtered. A TXT import does not contain image bytes.
 
-Full ZIP/JSON restore **replaces the current collection** after confirmation. Restore your previous backup, if available. To add or update individual characters, import character TXT files instead.
+## An imported ZIP is rejected
 
-## The app does not generate portraits directly
+Only **Karacter backup ZIPs**, not arbitrary ZIP files, can be imported. The app's ZIP reader expects the supported, uncompressed archive structure. If you compressed a saved JSON yourself with a different ZIP method, extract the JSON first and try importing it directly. This GitHub Wiki ZIP is **not** an application backup.
 
-By design, Karacter prepares prompts. Generate the picture in ChatGPT or another external tool, then import the saved image.
+## Importing my backup replaced my current library
 
-## Still stuck?
+Complete JSON/ZIP restore replaces the workspace after confirmation. If you exported a safety backup, restore it to recover the prior state. Single-character TXT imports have a different workflow.
 
-Check [Installation](Installation), [Character Sheets and Backups](Character-Sheets-and-Backups), and [Technical Reference](Technical-Reference). When reporting a bug, include the Karacter version, browser, steps to reproduce, and whether you opened it with `file://`.
+## The prompt did not change after an axis edit
+
+A manually edited prompt may remain fixed until **Regenerate** is clicked. The prompt text is not the same thing as the persisted personality profile.
+
+## A batch image was skipped
+
+Check the strict filename pattern, character slug, theme ID and mode. The batch operation reports unmatched/ambiguous files and may skip them. See [Portrait Gallery](Portrait-Gallery).
+
+## Languages are mixed
+
+The UI is bilingual, but user-supplied narrative texts and source-pack material do not translate automatically. Technical errors can also remain in their original language.
+
+## Reporting a bug
+
+Record the **Karacter version**, operating system, browser, exact URL/origin, steps to reproduce, whether a backup restores correctly, and any console error. Avoid sharing private authored text or entire backups publicly unless you intend to.
+
+**Next:** [Installation](Installation) · [Data Safety and Privacy](Data-Safety-and-Privacy)

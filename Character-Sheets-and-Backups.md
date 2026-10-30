@@ -1,51 +1,55 @@
-# Character Sheets, Exports, and Backups
+# Character Sheets and Backups
 
-## Which format should I use?
+Karacter is local-first. Your working library lives in browser storage; **external backups are essential**.
 
-| Format | Purpose | Includes portraits? | Reimport |
+## Pick the right export
+
+| Format | Intended use | Image bytes? | Complete shared timeline? |
 |---|---|---|---|
-| **Individual TXT sheet** | Edit or share a character profile | No | Yes |
-| **TXT sheets ZIP** | One human-readable TXT for each character | No | Yes |
-| **Batch prompts TXT** | Image prompts for the displayed collection | No | Not as characters |
-| **Scenario TXT** | Discussion about one situation | No | Not as a full character |
-| **Complete JSON** | Portable collection backup | **Yes** | Yes, replaces collection |
-| **Complete Backup ZIP** | JSON backup, plus copies of TXT sheets and prompts | **Yes, in the JSON inside** | Yes, replaces collection |
+| **Character TXT** | Edit or share one character | No | No |
+| **Story TXT** | Read or share a character's accepted events | No | Not a full workspace |
+| **Comparison TXT** | Share two reactions under shared conditions | No | No |
+| **Prompt TXT** | Reuse image-generation instructions | No | No |
+| **Complete JSON** | Restore whole working library | **Yes** | **Yes** |
+| **Complete ZIP** | Portable workspace backup with companion TXT files/prompts | **Yes** (in `karacter-backup.json`) | **Yes** |
 
-## Editing a character TXT sheet
+## Export a complete ZIP backup
 
-1. Open a character and select **TXT sheet**.
-2. Open the downloaded file in a text editor.
-3. Edit the values within the labeled sections; keep the section markers intact.
-4. In **Personality polarities**, each two-pole pair must add up to **6**.
-5. Use **Import** to read the updated sheet.
+1. Wait for **Saved locally** in the top bar.
+2. Open **Backup / Export**, then choose the complete ZIP option.
+3. Save the downloaded file outside the app folder, ideally with a date in your backup directory.
+4. Keep more than one recent copy. Test restore in a separate browser profile or local origin before relying on it.
 
-When an imported character matches an existing character ID, Karacter can update the record while preserving its portrait references. TXT files do not contain the binary image data.
+The full ZIP normally contains `karacter-backup.json`, a manifest, per-character sheet copies and prompts. The JSON carries **image bytes and SHA-256 checksums**, character records, story events, runs, relationships and other workspace data.
 
-A project example is available at `fiches/king-klown.txt`.
+## Import a standardized file
 
-## Exporting a complete backup
+Version 7.4 has **one Import file action**, not one import button per bundled universe.
 
-1. Select **Backup ZIP** (or **JSON**) in the application.
-2. Save the file outside the extracted project folder, such as a separate backup location.
-3. Keep more than one dated backup if you regularly edit characters or portraits.
+- **Character TXT:** adds or replaces a single character after confirmation. Portrait bytes and shared story history are not contained in the TXT; be careful when replacing an existing ID.
+- **Complete JSON/ZIP:** previews an import and then **replaces the current workspace** after confirmation. Take a safety backup first.
+- **Earlier Karacter backups:** supported formats can be migrated; review any warnings and the character data afterward.
 
-**Backup ZIP** includes a JSON payload with the character collection and embedded portraits. The TXT and prompt files included in the archive are additional convenient copies.
+**Important:** the ZIP you download for this **GitHub Wiki** is *not* a Karacter application backup. Do not feed `Karacter.wiki.zip` into **Import file**.
 
-## Restoring a backup
+## TXT editing details
 
-1. Export a safety backup of your current collection.
-2. In Karacter, select **Import** and choose a complete Karacter ZIP or JSON backup.
-3. Confirm the replacement prompt.
-4. Verify characters, linked sliders, and theme-specific portraits.
+A current character export begins:
 
-**Important:** Importing a full backup **replaces the current collection**. Importing individual TXT character sheets is a different workflow.
+```text
+KARACTER CHARACTER SHEET v6
+```
 
-## Migrating from older releases
+Plain-text sections such as `[NAME]` and `[MOTIVATION]` are paired with a machine-readable `[JSON_RECORD]` section. Keep the markers and JSON valid if you edit it manually. Each polarity stores an integer left score from **0 through 6**; the right score is derived as `6 - leftScore`.
 
-Older Karacter sheets and saves can be imported. Earlier single-slider or signed/1–7 scales may be converted approximately into the current **paired 0–6** format. Review converted values, as not every older trait maps perfectly to a two-pole axis.
+The TXT sheet's **v6** label is a portable data format version, **not** the Karacter 7.4 application version.
 
-## Storage warning
+## What happens if an import fails?
 
-Browser `localStorage` and `IndexedDB` are not guaranteed long-term archives. Moving `index.html`, clearing site data, or switching browsers may hide or remove saved content. Keep external ZIP backups and test restoration occasionally.
+The current implementation uses IndexedDB transactions for workspace and artwork writes, aiming to avoid partially restored data. A visible **NOT SAVED** warning means local persistence has failed; do not close the tab assuming changes were committed. Save/export a safety copy and use **Retry save**.
 
-**Next:** [Troubleshooting](Troubleshooting) · [Technical Reference](Technical-Reference)
+## After restoring
+
+Check universe counts, one edited character, one accepted story event, and at least one image in each relevant theme/mode. Local browser behavior on your device still needs direct validation after closing and reopening the browser.
+
+**Next:** [Data Safety and Privacy](Data-Safety-and-Privacy) · [Troubleshooting](Troubleshooting)

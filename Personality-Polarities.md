@@ -1,56 +1,52 @@
 # Personality Polarities
 
-## The philosophy
-
-Karacter represents personality as **context-sensitive pairs of tendencies**, not a list of “strengths” and “flaws.” Each pole can be useful or challenging depending on the circumstances.
-
-A tendency toward caution may help someone notice danger or delay a needed decision. A tendency toward boldness may encourage exploration or introduce avoidable risk. **Neither side is worth more than the other.**
-
-> The axes are creative simplifications. In everyday psychology, some traits are independent rather than strict opposites. Karacter's numbers are not validated psychometric scores.
+Karacter's defining principle: **a tendency is not automatically a strength or a flaw**. Its usefulness depends on circumstances.
 
 ## Two linked 0–6 scales
 
-Each personality axis shows **two sliders**, one for each pole. The two values always total **6**.
+Each axis has two named poles. The two sliders are linked:
 
-| Caution | Boldness | Emphasis |
-|---:|---:|---|
-| 6 | 0 | Caution strongly emphasized |
-| 5 | 1 | Caution clearly emphasized |
-| 4 | 2 | Caution slightly emphasized |
-| **3** | **3** | **Balanced / equal emphasis** |
-| 2 | 4 | Boldness slightly emphasized |
-| 1 | 5 | Boldness clearly emphasized |
-| 0 | 6 | Boldness strongly emphasized |
+```text
+Prudence  [5 / 6]    Audace  [1 / 6]    5 + 1 = 6
+Prudence  [3 / 6]    Audace  [3 / 6]    3 + 3 = 6
+Prudence  [0 / 6]    Audace  [6 / 6]    0 + 6 = 6
+```
 
-There are no positive or negative signs. A score of 0 is **not a failure** and a score of 6 is **not perfection**. Moving either slider automatically adjusts the other.
+Moving either slider automatically updates the other. No `+` or `−` ranking is used, and **neither end is morally superior**.
 
-## Edit an existing axis
+## What a score means—and does not mean
 
-1. Open a character in **Studio**.
-2. Find **Personality polarities**.
-3. Move either slider and observe the paired score.
-4. Select **Edit** to change the left/right pole labels and their notes.
-5. For each pole, describe:
-   - **Visual cues:** posture, expression, eye contact, gestures, composition.
-   - **When it helps:** a context in which that tendency supports the character.
-   - **When it complicates things:** a context in which the tendency creates friction.
+A score indicates a **habitual preference within the named context**, not ability, intelligence, courage, mental health, or human worth. `Prudence 5 / Audace 1` means this character usually *prefers a cautious approach* in the situations covered by that axis. It does **not** mean the character cannot be courageous.
 
-Example custom axis: **Independence ↔ Collaboration**. A middle position of 3/3 gives both terms equal emphasis in the current character design.
+This is an intentionally simplified creative model. Real people can be highly cautious in planning **and** audacious in action, and many named qualities are not true psychological opposites. Choose meaningful contexts rather than treating the axis as scientific measurement.
 
-## Add or remove an axis
+## Every pole has trade-offs
 
-Select **Add a polarity (2 poles)**, supply both labels, and save it. New axes start with balanced values (3 / 3), and you can give them custom visual guidance. Axes are editable per character.
+An axis can store:
 
-## How polarities affect image prompts
+- A **left and right label**.
+- A context in which the axis applies.
+- Visual cues for each pole.
+- Situations where **each pole** may help.
+- Situations where **each pole** may complicate things.
 
-The prompt describes the character's current pole values and translates the relevant tendencies into **visual instructions**, such as:
+Example:
 
-- A deliberate, observant stance for a strongly cautious presentation.
-- A forward-moving, engaged pose for a strongly bold presentation.
-- A composed or expressive face based on the applicable axis.
+| Pole | Can help when… | Can complicate when… |
+|---|---|---|
+| Prudence | A risky decision needs verification | Urgent action is required |
+| Audace | The team must explore an unfamiliar option | The consequences are poorly understood |
 
-These are **design suggestions**, not fixed predictions about how real people look.
+These are narrative possibilities, not verdicts.
 
-If you manually edit the prompt text, use **Regenerate** to restore the automatically generated version with your current sliders. Themes change appearance, not personality scores.
+## Editing axes
 
-**Next:** [Visual Themes and Prompts](Visual-Themes-and-Prompts) · [Archetypes and Situations](Archetypes-and-Situations)
+Open **Understand**, switch to **Studio** for the full profile, then customize any axis. You can rename both poles, revise contextual/visual descriptions, create new axes, remove axes and move axes **up or down**. **Explorer** shows a simplified subset of up to four axes; hidden axes are not deleted.
+
+John Doe begins with **zero axes** by design. Add only what serves the character.
+
+## How polarities affect simulations and art
+
+The simulation engine uses these preferences as **one input** among values, fears, relationships, scenario stakes and story memories. It proposes multiple paths, not a single inevitable response. The image prompt uses selected visual cues to support a recognizable design; a still portrait cannot prove a psychological trait.
+
+**Next:** [Simulations and Comparison](Simulations-and-Comparison) · [Visual Themes and Prompts](Visual-Themes-and-Prompts)
