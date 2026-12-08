@@ -32,3 +32,10 @@
 - [Glossary](Glossary)
 - [Contributing](Contributing-and-Development)
 - [Publish Wiki](Publishing-the-Wiki)
+
+**December 2026 updates**
+
+- [Creative Asset Candidates](Creative-Asset-Candidates)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)

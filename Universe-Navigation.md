@@ -2,6 +2,19 @@
 
 Karacter 7.4 organizes characters under **universes**. The interface displays two built-in universes in a defined order, with support for additional user-created universes.
 
+## 7.4 default universe navigation
+
+> Source: `docs/RELEASE_7_4.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Product decision
+
+The default universe navigation now has exactly two entries, ordered as:
+
+1. **King Klown** — 39 profiles from Kristal MEDIA and King Clown Canon on a clean installation.
+2. **Blank Universe** — **John Doe**, an intentionally minimal starter character (no polarities, no defined emotions, values, motivations, narrative conflict or visual signature).
+
+The **All universes** filter is a view control, not an additional universe. Other universes created by an end user remain available and are never deleted by this migration.
+
 ## Default library
 
 | Order | Universe | Fresh-install content |

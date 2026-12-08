@@ -1,5 +1,10 @@
 # Karacter — Character Psychology Studio
 
+> **December 7, 2026 snapshot update.** Karacter 7.4 adds an optional UCKK review candidate export alongside the existing Ékole export; this does not alter the character canon.
+
+- [Creative Asset Candidates](Creative-Asset-Candidates)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
 **Documentation for Karacter 7.4 · English · Local-first**
 
 **Create · Understand · Simulate · Remember · Evolve · Visualize**

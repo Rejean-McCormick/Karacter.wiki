@@ -42,3 +42,25 @@ Simulation runs and comparisons can accumulate. **Clean unused history** removes
 **Situation:** Two allies disagree about whether to enter an unknown place. One usually plans carefully; the other prefers taking initiative. Ask *what each notices, what each fears, and what compromise the relationship makes possible*—not which personality is better.
 
 **Next:** [Story Memory and Growth](Story-Memory-and-Growth) · [Personality Polarities](Personality-Polarities)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Model specification; simulations are not predictions of real people.
+
+### Purpose
+
+Given a character, a shared scenario and stakes, generate **multiple plausible hypotheses** about what the character might feel, think, do and need. Explain which authored details influenced each hypothesis. Do not determine the one true response; never diagnose people.
+
+### Output contract
+
+A `SimulationRun` contains `id`, `engineVersion`, `inputsHash`, `characterSnapshot`, `scenarioSnapshot`, timestamp and at least **three** `candidates`.
+
+Every candidate has:
+
+- `path`: `habitual | deliberate-alternative | surprising-but-grounded`;
+- `feelings[]`, `interpretation`, `action`, `underlyingNeed`, `tension`;
+- `evidence[]` with `sourceType`, source ID/path, a user-readable reason, polarity if relevant, and scenario consequence;
+- `possibleUpside`, `possibleTradeoff`, `editable`, `userEdited`, `locked`;
+- no synthetic confidence percentage, diagnosis or goodness/ranking score.
+
+Source du dépôt : `docs/domain/05_SIMULATION_ENGINE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

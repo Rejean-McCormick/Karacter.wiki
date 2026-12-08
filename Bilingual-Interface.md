@@ -28,3 +28,24 @@ Some source-pack descriptions, custom templates, older authored text or technica
 For localization architecture and future contributions, see [Technical Reference](Technical-Reference) and [Contributing and Development](Contributing-and-Development).
 
 **Next:** [Getting Started](Getting-Started) · [Troubleshooting](Troubleshooting)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Design requirements, not an accessibility certification.
+
+### Languages
+
+Karacter supports **English (`en`) and French (`fr`)** for every application-owned string: navigation, menus, controls, hints, dialogs, errors, comparison captions, example prompts and export UI.
+
+- Locale preference persists across sessions when storage is available.
+- Default locale: browser language if `fr` or `en`, otherwise English (proposed; review decision register).
+- User-authored strings **never auto-translate**: character names, lore, custom pole labels, custom scenes, relationships and prompt edits remain exact.
+- Built-in reference datasets use stable IDs and optional localized labels.
+- Schema keys/IDs are English and stable, independent of interface locale.
+- A locale change must not reset active character, tab, slider, scenario, stakes, theme or unsaved text.
+
+### Implementation
+
+Use key-based messages like `polarities.preferenceNote` with interpolation and plural rules where needed. Do not scrape/replace rendered DOM strings after the fact. Translate accessible names, validation messages, toast notifications and tooltips as first-class keys. Missing keys must be caught by tests and fallback visibly to English rather than broken placeholders.
+
+Source du dépôt : `docs/technical/04_I18N_ACCESSIBILITY.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

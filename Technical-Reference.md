@@ -1,5 +1,30 @@
 # Technical Reference — Karacter 7.4
 
+## Universe migration and creative output (7.4)
+
+Clean installation has King Klown (39 profiles) and Blank Universe (one intentionally minimal John Doe); All universes is a filter, not a universe. Migration merges the former default collections, retaining previous metadata, stable character IDs, authored content, relationships and visual assets. User-created universes are not deleted. John Doe is seeded once; deletion is respected. The 6.x proposed module layout in historical design notes is not the distributed 7.4 layout.
+
+The browser workspace separates canonical/authored character state, simulation candidates, storage and explicit exports. A simulation or visual brief is not a change to the character canon. The optional UCKK candidate handoff is additive to the existing Ékole export; neither a candidate index nor a local review proves rights or publication approval. See [Creative Asset Candidates](Creative-Asset-Candidates) and [Character Sheets and Backups](Character-Sheets-and-Backups).
+
+### Snapshot code landmarks (static review)
+
+- `src/universes.js` — `johnDoe`, `align`, `ensureInstalled`, `visible`
+- `src/storage.js` — `openDB`, `transaction`, `listAssets`, `openIfNeeded`
+- `src/core.js` — `createCharacter`, `cloneCharacter`, `validate`, `updateAxis`
+- `src/engine.js` — `normalized`, `sha256`, `sha256Fallback`, `relevantAxes`
+- `src/creative-handoff.js` — `karacterCreativeCandidate`
+- `src/ekole-export.js` — `karacterEkoleExcerpt`
+- `tests/ui_smoke.py` — `inline_document`, `main`
+
+Owner documentation: `docs/technical/01_ARCHITECTURE.md`, `docs/RELEASE_7_4.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Local data descriptors; creative candidate review is not canonical acceptance.
+
+**Snapshot references:** `docs/schemas/character.schema.json`, `docs/schemas/image-asset.schema.json`, `docs/schemas/backup.schema.json`.
+
+
 This page summarizes the **current implementation**, not an earlier 4.5 file layout. For versioned contracts and detailed design rationale, use the main repository's `docs/` directory.
 
 ## Architecture

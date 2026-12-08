@@ -1,5 +1,7 @@
 # Getting Started
 
+> **December 7, 2026 update:** Karacter 7.4 adds an optional UCKK review candidate export alongside the existing Ékole export; this does not alter the character canon. See [Creative Asset Candidates](Creative-Asset-Candidates). Dated evidence below retains its original scope.
+
 Karacter opens locally in a modern browser. No account, hosted API, or build step is required for the standard application.
 
 ## Your first five minutes

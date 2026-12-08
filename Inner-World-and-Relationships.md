@@ -44,3 +44,29 @@ In **Simulate**, optionally choose another character involved in the situation. 
 A milestone can describe an event and a possible shift in behavior or belief. Applying growth is a separate explicit action that updates the character's **limiting belief**, with an undo option. Polarity scores do not move automatically because a story event happened.
 
 **Next:** [Story Memory and Growth](Story-Memory-and-Growth) · [Simulations and Comparison](Simulations-and-Comparison)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Fictional character modelling, not psychological assessment.
+
+### Emotion model
+
+- `recurringEmotions[]` represents emotions that are familiar to a character, not immutable personality traits.
+- `SceneReaction.feelings[]` represents emotions arising in one scene; these can be different and even contradictory.
+- Multiple simultaneous emotions are valid (e.g., excitement and fear).
+- Emotions are described with words; intensity MAY be an optional editorial tag but MUST NOT claim physiological precision.
+- User-written emotion labels are allowed; predefined language-neutral IDs map to French/English visible labels.
+
+### Relationship model
+
+A relationship is an author-maintained narrative connection, not a measured compatibility score. Schema uses a **canonical workspace-level record** to avoid contradictory copies in two character records.
+
+Proposed fields: `id`, `sourceCharacterId`, `targetCharacterId`, `type`, `label`, `context`, `history`, `trustNote`, `tensionNote`, `isReciprocalDescription`, `updatedAt`.
+
+- `type` can be ally, rival, mentor, protege, family, friend, adversary, complex, custom.
+- A directed relationship can exist from A to B without forcing B's feelings toward A.
+- A reciprocal claim is explicit and may be described asymmetrically using notes.
+- Personal relationship data does not vary when switching visual themes.
+- A scenario can optionally reference one `targetCharacterId` to situate its stakes.
+
+Source du dépôt : `docs/domain/04_EMOTIONS_AND_RELATIONSHIPS.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

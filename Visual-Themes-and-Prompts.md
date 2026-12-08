@@ -40,3 +40,22 @@ If you edit the prompt directly, your draft is preserved until you regenerate it
 The Create screen includes a batch-prompt export for multiple character prompts. Confirm the selected visual theme and check the generated text before sending it to an image provider. **Batch prompts** are text instructions, not generated artwork.
 
 **Next:** [Portrait Gallery](Portrait-Gallery) · [Personality Polarities](Personality-Polarities)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Prompt specification; generation and rights clearance are separate.
+
+### Output scope
+
+Karacter prepares **copyable text** for ChatGPT/DALL·E or another external image tool. The baseline v6 has no network generation API. All three modes request **one square image** (`1:1`, target 1024×1024 unless external service differs).
+
+### Personality → visuals rules
+
+- Favor observable behavior, posture, gaze direction and gesture in context, not stereotypes about appearance or protected traits.
+- A high preference for reserve should not force downcast eyes or sadness; it may suggest a deliberate, measured social presentation **when relevant**.
+- Many personality attributes, like loyalty or wisdom, do not have unique facial expressions: use narrative action or props only if grounded in story fields.
+- Neutral 3/3 preferences should not be described as middling talent.
+- If a priority visual cue contradicts the identity lock, identity lock wins; flag the conflict for author review.
+- User-written 'negative prompts' (e.g. "not a circus clown") remain authoritative over automatic theme defaults.
+
+Source du dépôt : `docs/visuals/02_PROMPT_SPEC.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

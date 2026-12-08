@@ -50,3 +50,32 @@ John Doe begins with **zero axes** by design. Add only what serves the character
 The simulation engine uses these preferences as **one input** among values, fears, relationships, scenario stakes and story memories. It proposes multiple paths, not a single inevitable response. The image prompt uses selected visual cues to support a recognizable design; a still portrait cannot prove a psychological trait.
 
 **Next:** [Simulations and Comparison](Simulations-and-Comparison) · [Visual Themes and Prompts](Visual-Themes-and-Prompts)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Domain semantics; fictional characters only.
+
+### Context is mandatory for interpretation
+
+A standard axis has an `appliesWhen` text, such as "when facing uncertain opportunities" for Caution ↔ Boldness. Without context, the scale risks incorrectly implying that cautious characters cannot act bravely.
+
+Example: **Caution 5 / Boldness 1** means "when choosing how to handle uncertainty, the character usually prepares and checks risks". It DOES NOT mean "the character is incapable of brave acts".
+
+A different context can elicit a different choice without changing the baseline. A character can be analytical *and* quick to act; the axis only says which approach is preferred when the two are meaningfully in tension.
+
+### Standard eight starting axes (editable templates)
+
+| Template ID | Left | Right | Example applicable context |
+|---|---|---|---|
+| `caution-boldness` | Caution | Boldness | Facing uncertainty or potential danger |
+| `reserve-expression` | Reserve | Expressiveness | Joining or contributing to social interaction |
+| `reflection-spontaneity` | Reflection | Spontaneity | Responding to unexpected events |
+| `familiarity-exploration` | Familiarity | Exploration | Encountering new possibilities |
+| `objectives-relationships` | Task focus | Relationship focus | Deciding where to direct attention in a group |
+| `containment-expression` | Emotional containment | Emotional expression | Showing personal feelings to others |
+| `speed-patience` | Quick pace | Patient pace | Deciding how much time to devote to a task |
+| `practicality-imagination` | Practicality | Imagination | Developing a first approach to a problem |
+
+These are **creative contrasts**, not scientific psychological opposites. All can be renamed. A custom axis may be a contrast rather than a strictly opposing psychological dimension.
+
+Source du dépôt : `docs/domain/02_POLARITIES.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

@@ -37,3 +37,24 @@ The **Story** screen supports an exported story TXT for reading and sharing. An 
 Keep the emphasis on emotions, intentions and consequences, not labels or diagnoses. Encourage questions such as "What else could the character have done?" and "Would that choice work in a different situation?"
 
 **Next:** [Simulations and Comparison](Simulations-and-Comparison) · [Inner World and Relationships](Inner-World-and-Relationships)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Domain model; distinguish narrative state from observed facts.
+
+### Narrative identity, conflict and growth
+
+A compelling fictional character has more than numerical tendencies. The story layer explains **why decisions matter** and how a character can evolve without forcing the base personality to change.
+
+### Growth timeline
+
+A `Milestone` records:
+
+- `title`, `order`, optional fictional/story date and narrative context;
+- what happened (`event`), what the character believed before and after, behavior they chose;
+- relationships affected, lessons learned or rejected;
+- optional `axisObservations[]` (how they acted in that specific scene), not automatic changes to their baseline axes.
+
+**Critical distinction:** `observedBehavior` is contextual; it MUST NOT automatically rewrite `character.polarities`. User can explicitly choose "Apply as new baseline" with before/after preview, creating a reversible versioned edit.
+
+Source du dépôt : `docs/domain/03_NARRATIVE_AND_GROWTH.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

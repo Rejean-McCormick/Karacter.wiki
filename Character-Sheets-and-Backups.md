@@ -42,6 +42,10 @@ KARACTER CHARACTER SHEET v6
 
 Plain-text sections such as `[NAME]` and `[MOTIVATION]` are paired with a machine-readable `[JSON_RECORD]` section. Keep the markers and JSON valid if you edit it manually. Each polarity stores an integer left score from **0 through 6**; the right score is derived as `6 - leftScore`.
 
+The current `src/txt.js` exporter emits the unadorned header shown above and the `[JSON_RECORD]` / `[/JSON_RECORD]` delimiters; there is no closing sheet marker. The parser applies visible fields such as name and role to the decoded JSON and checks the ID, name and integer left scores (0–6). Edit nested data in the JSON record, not in invented human-readable axis blocks. The imported ID comes from the JSON, not the edited name.
+
+**Specification drift:** `docs/technical/07_TXT_SHEETS.md` describes a different v6 header, closing marker and `[MACHINE_JSON]` block, plus named-axis matching/conflict handling. Those are documented intentions, not the current `src/txt.js` format. Do not substitute these delimiters for actual exports; the current v6 parser requires `JSON_RECORD`. The legacy parser recognizes its v4/v4.x/v5 markers separately.
+
 The TXT sheet's **v6** label is a portable data format version, **not** the Karacter 7.4 application version.
 
 ## What happens if an import fails?
@@ -53,3 +57,5 @@ The current implementation uses IndexedDB transactions for workspace and artwork
 Check universe counts, one edited character, one accepted story event, and at least one image in each relevant theme/mode. Local browser behavior on your device still needs direct validation after closing and reopening the browser.
 
 **Next:** [Data Safety and Privacy](Data-Safety-and-Privacy) · [Troubleshooting](Troubleshooting)
+
+**Sources:** `src/txt.js`, `docs/technical/07_TXT_SHEETS.md`. See [Technical Reference](Technical-Reference).
