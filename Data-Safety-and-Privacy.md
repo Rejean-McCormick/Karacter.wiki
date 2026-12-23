@@ -1,5 +1,9 @@
 # Data Safety and Privacy
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The export derives from the existing pedagogical excerpt. It does not disclose the full character model, images, relationship graph or identity. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Karacter is designed as an **offline-first, single-user local application**. Its ordinary editing and simulation workflows do not require an account or cloud database.
 
 ## 7.4 non-destructive migration and limits

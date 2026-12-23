@@ -1,5 +1,11 @@
 # Karacter — Character Psychology Studio
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** A bounded educational candidate export complements the existing Ekole and UCKK review paths.
+>
+> **Version/scope: ** 7.4.0 (declared package). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Karacter 7.4 adds an optional UCKK review candidate export alongside the existing Ékole export; this does not alter the character canon.
 
 - [Creative Asset Candidates](Creative-Asset-Candidates)

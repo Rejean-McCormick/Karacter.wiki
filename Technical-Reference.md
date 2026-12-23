@@ -1,5 +1,9 @@
 # Technical Reference — Karacter 7.4
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The function karacterEducationArtifact produces koa.education-artifact/1, tool=karacter, status=candidate. The summary is limited to name, role and intention (maximum 2,000 characters). [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Universe migration and creative output (7.4)
 
 Clean installation has King Klown (39 profiles) and Blank Universe (one intentionally minimal John Doe); All universes is a filter, not a universe. Migration merges the former default collections, retaining previous metadata, stable character IDs, authored content, relationships and visual assets. User-created universes are not deleted. John Doe is seeded once; deletion is respected. The 6.x proposed module layout in historical design notes is not the distributed 7.4 layout.
